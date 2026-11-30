@@ -1,6 +1,6 @@
 import random
 
-char = "123456789!@#$%^&*()ABCDEGHIJKLMNOPQRSTUVWXYZ"
+char = "123456789!@#$%^&*()ABCDEGHIJKLMNOPQRSTUVWXYZabcderfghijklmnopqrstuvwxyz"
 print(" Through this code you can genrate you password ")
 num = int(input("Please enter the length of password\n :"))
 
